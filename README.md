@@ -4,9 +4,15 @@ Author: Ty Brennan
 
 [Github](https://github.com/ly49nkallo): ly49nkallo
 
+## AI Usage 
+
+I, Ty Brennan, do solemnly swear, that to the best of my knowledge, no AI generated code is present in this repository.
+
+Additionally, all ideas and choices that affect the project in a structural capacity are, likewise, my own, in origin and in execution.
+
 ## Description
 
-Simple Chess Engine
+Simple Chess Engine, inspired by the lovely [Chess Programming Wiki](https://chessprogramming.org/), which has been an invaluable asset in working on this repository. Some code (such as bitwise operations) is inspired by or copied from this wiki.
 
 ## License
 
